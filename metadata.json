@@ -1,0 +1,7 @@
+{
+  "name": "SpirituLead: Medical Student Spiritual Clinical Guide",
+  "description": "An interactive clinical tool for medical students to master spiritual history taking (FICA/HOPE), explore evidence-based research, and engage in diverse patient simulations to bridge the gap in spiritual care education.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
